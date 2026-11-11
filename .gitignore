@@ -10,3 +10,5 @@ data/interim/
 tools/
 results/**/*.csv.unpacked
 paper/qa/
+config.bat
+node_modules

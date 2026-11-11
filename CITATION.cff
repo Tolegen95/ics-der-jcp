@@ -4,6 +4,15 @@ title: "ICS-DER: code and saved outputs for 'Reliability of Technique and Mitiga
 version: 1.0.0
 date-released: 2026-11-11
 license: MIT
+doi: 10.5281/zenodo.24127121
+repository-code: "https://github.com/Tolegen95/ics-der-jcp"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24127120
+    description: Concept DOI (all versions)
+  - type: doi
+    value: 10.5281/zenodo.24127121
+    description: Version 1.0.0
 type: software
 authors:
   - family-names: Abisheva

@@ -1,5 +1,9 @@
 # ICS-DER: reference-robust evaluation of technique and mitigation recommendations
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24127121.svg)](https://doi.org/10.5281/zenodo.24127121)
+
+Archived release v1.0: https://doi.org/10.5281/zenodo.24127121 (all versions: https://doi.org/10.5281/zenodo.24127120).
+
 Code, frozen rules, reference mappings and saved per-run outputs for the article
 
 > **Reliability of Technique and Mitigation Recommendations from Industrial Network Anomalies:
