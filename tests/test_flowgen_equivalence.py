@@ -23,6 +23,8 @@ from Enums import FlowGeneratorActions  # noqa: E402
 
 from src.icsder.flowgen import convert  # noqa: E402
 
+import utils.transport
+import utils.session
 FEATURES = ["duration", "sPackets", "rPackets", "sBytesSum", "rBytesSum", "sBytesMax", "rBytesMax",
             "sBytesMin", "rBytesMin", "sBytesAvg", "rBytesAvg", "sLoad", "rLoad", "sPayloadSum",
             "rPayloadSum", "sPayloadMax", "rPayloadMax", "sPayloadMin", "rPayloadMin", "sPayloadAvg",
