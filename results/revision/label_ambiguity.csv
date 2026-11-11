@@ -1,0 +1,4 @@
+point,all_flows,ambiguous_flows,attack_flows,ambiguous_attacks
+cic_external,25105,0,213,0
+cic_scada,389722,118,4977,118
+cic_ied,526246,0,474,0

@@ -1,0 +1,29 @@
+# Attack families: a shared label space for cross-dataset evaluation, derived from the
+# primary ATT&CK for ICS technique of each class (kb/class_mapping.yaml).
+#   reconnaissance       - T0846 Remote System Discovery, T0861 Point & Tag Identification
+#   denial_of_service    - T0814 Denial of Service, T0815 Denial of View
+#   unauthorized_command - T1692.001 Command Message
+#   spoofed_reporting    - T1692.002 Reporting Message
+#   brute_force_io       - T0806 Brute Force I/O
+#   adversary_in_middle  - T0830 Adversary-in-the-Middle
+# Families present in both datasets: reconnaissance, denial_of_service, unauthorized_command.
+
+icsflow:
+  ip-scan: reconnaissance
+  port-scan: reconnaissance
+  ddos: denial_of_service
+  replay: unauthorized_command
+  mitm: adversary_in_middle
+
+cicmodbus2023:
+  recon: reconnaissance
+  query_flooding: denial_of_service
+  length_manipulation: denial_of_service
+  delay_response: denial_of_service
+  payload_injection: unauthorized_command
+  frame_stacking: unauthorized_command
+  replay: unauthorized_command
+  baseline_replay: spoofed_reporting
+  false_data_injection: spoofed_reporting
+  brute_force_io: brute_force_io
+  brute_force_write: brute_force_io

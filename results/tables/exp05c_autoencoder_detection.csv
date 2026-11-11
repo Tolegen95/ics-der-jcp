@@ -1,0 +1,13 @@
+target,seed,point,attacks,attack_alerts,false_alerts,normal,explain_recommend_ms_per_alert
+CIC (unknown to model),0,cic_external,180,180,124,2829,0.30435972229396513
+CIC (unknown to model),0,cic_scada,2767,2763,3116,37994,0.2958730246140775
+CIC (unknown to model),0,cic_ied,362,309,3357,59177,0.30122626863697294
+ICS-Flow (unknown to model),0,icsflow,9012,8483,3175,25233,0.29302051656329836
+CIC (unknown to model),1,cic_external,180,180,115,2829,0.28764861110377954
+CIC (unknown to model),1,cic_scada,2767,2763,2819,37994,0.2908723760405765
+CIC (unknown to model),1,cic_ied,362,309,3682,59177,0.2990335760194308
+ICS-Flow (unknown to model),1,icsflow,9012,8212,2962,25233,0.2949455623465248
+CIC (unknown to model),2,cic_external,180,180,123,2829,0.3014314833207108
+CIC (unknown to model),2,cic_scada,2767,2763,2669,37994,0.3269973155984927
+CIC (unknown to model),2,cic_ied,362,309,3408,59177,0.3158968447030953
+ICS-Flow (unknown to model),2,icsflow,9012,8110,2980,25233,0.3013442971623209

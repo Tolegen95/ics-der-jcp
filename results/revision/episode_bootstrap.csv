@@ -1,0 +1,33 @@
+target,comparator,metric,difference,ci_low,ci_high,episode_clusters,detected_classes,bootstrap_replicates
+CIC (unknown to model),constant source/development technique,technique,0.4064327485380117,0.39692982456140347,0.4144736842105263,271,6,5000
+CIC (unknown to model),constant source/development technique,p_fixed,0.09768680961663416,0.08616634178037685,0.10745289148797918,271,6,5000
+CIC (unknown to model),constant source/development technique,ndcg5,0.10289081882936074,0.08880376719252782,0.11512648018206535,271,6,5000
+CIC (unknown to model),constant source/development technique,idf_precision,0.023685725057926432,0.010149052069754472,0.035074857011862595,271,6,5000
+CIC (unknown to model),generic top-5,technique,0.4064327485380117,0.39766081871345027,0.4144736842105263,271,6,5000
+CIC (unknown to model),generic top-5,p_fixed,0.09768680961663416,0.08638726445743987,0.10723196881091615,271,6,5000
+CIC (unknown to model),generic top-5,ndcg5,0.10289081882936074,0.08904837141539762,0.11517428999008802,271,6,5000
+CIC (unknown to model),generic top-5,idf_precision,0.1344442866106685,0.1211366917745804,0.14605877965589106,271,6,5000
+CIC (unknown to model),hybrid (3 evidence + 2 generic),technique,0.0,0.0,0.0,271,6,5000
+CIC (unknown to model),hybrid (3 evidence + 2 generic),p_fixed,0.060246913580246884,0.05530864197530861,0.06469135802469134,271,6,5000
+CIC (unknown to model),hybrid (3 evidence + 2 generic),ndcg5,0.03928495848483538,0.035861829752057005,0.042365774344335916,271,6,5000
+CIC (unknown to model),hybrid (3 evidence + 2 generic),idf_precision,0.09059994321225494,0.08596587828800725,0.09449427583654546,271,6,5000
+CIC (unknown to model),target-majority technique (label-informed),technique,0.07309941520467837,0.06432748538011696,0.08114035087719298,271,6,5000
+CIC (unknown to model),target-majority technique (label-informed),p_fixed,0.43102014294996743,0.4197205977907733,0.44078297595841454,271,6,5000
+CIC (unknown to model),target-majority technique (label-informed),ndcg5,0.20395494673985656,0.1896207273018563,0.21623841790058382,271,6,5000
+CIC (unknown to model),target-majority technique (label-informed),idf_precision,0.19035239172459306,0.1773822043873065,0.2022376872830066,271,6,5000
+ICS-Flow (unknown to model),constant source/development technique,technique,0.14781479186980706,0.1304321025870739,0.16649042938181857,60,5,5000
+ICS-Flow (unknown to model),constant source/development technique,p_fixed,-0.05288234498636746,-0.057281652791122434,-0.04855790962643187,60,5,5000
+ICS-Flow (unknown to model),constant source/development technique,ndcg5,0.06090523186300143,0.04219715036630043,0.07891433826807391,60,5,5000
+ICS-Flow (unknown to model),constant source/development technique,idf_precision,0.0318435867532906,0.013848365232012542,0.04939232439423259,60,5,5000
+ICS-Flow (unknown to model),generic top-5,technique,0.14781479186980706,0.12938840348853947,0.1656089463803015,60,5,5000
+ICS-Flow (unknown to model),generic top-5,p_fixed,-0.09288234498636745,-0.09738305475687549,-0.08848147870545323,60,5,5000
+ICS-Flow (unknown to model),generic top-5,ndcg5,0.03169156189446012,0.013314689728503411,0.050026757652159526,60,5,5000
+ICS-Flow (unknown to model),generic top-5,idf_precision,0.053714364354038015,0.03539496751337479,0.07278404405851148,60,5,5000
+ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),technique,0.0,0.0,0.0,60,5,5000
+ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),p_fixed,-0.10097872244161923,-0.10336147253552909,-0.09884419609894608,60,5,5000
+ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),ndcg5,-0.07955822556422187,-0.08141614371398377,-0.0778157058433088,60,5,5000
+ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),idf_precision,0.038794322461647046,0.027181014623396657,0.050883856797447585,60,5,5000
+ICS-Flow (unknown to model),target-majority technique (label-informed),technique,-0.05218520813019294,-0.07136732517585456,-0.03383456355955857,60,5,5000
+ICS-Flow (unknown to model),target-majority technique (label-informed),p_fixed,-0.13288234498636747,-0.1373263856105336,-0.12875770813819362,60,5,5000
+ICS-Flow (unknown to model),target-majority technique (label-informed),ndcg5,-0.008133036586372478,-0.02661202087035235,0.010340789859946999,60,5,5000
+ICS-Flow (unknown to model),target-majority technique (label-informed),idf_precision,0.016383916067543962,-0.002187981762217591,0.034689883319042956,60,5,5000

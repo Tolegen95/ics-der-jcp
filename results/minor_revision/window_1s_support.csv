@@ -1,0 +1,10 @@
+split,label,flows
+target_normal_train,Normal,20000
+test,Normal,56098
+test,baseline_replay,52
+test,delay_response,76
+test,false_data_injection,46
+test,frame_stacking,46
+test,length_manipulation,59
+test,payload_injection,34
+test,query_flooding,49

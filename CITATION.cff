@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this software or the saved outputs, please cite the article and this archive."
+title: "ICS-DER: code and saved outputs for 'Reliability of Technique and Mitigation Recommendations from Industrial Network Anomalies: A Reference-Robust Evaluation on Two Laboratory Datasets'"
+version: 1.0.0
+date-released: 2026-11-11
+license: MIT
+type: software
+authors:
+  - family-names: Abisheva
+    given-names: Gulsipat
+    affiliation: "TSARKA R&D LLP, Astana, Kazakhstan"
+  - family-names: Atanbayev
+    given-names: Yernat
+    affiliation: "TSARKA R&D LLP, Astana, Kazakhstan"
+  - family-names: Satiyev
+    given-names: Olzhas
+    affiliation: "TSARKA R&D LLP, Astana, Kazakhstan"
+  - family-names: Seniushin
+    given-names: Igor
+    affiliation: "TSARKA R&D LLP, Astana, Kazakhstan"
+  - family-names: Glazyrina
+    given-names: Natalya
+    affiliation: "TSARKA R&D LLP, Astana, Kazakhstan"
+  - family-names: Gaifullin
+    given-names: Maxim
+    affiliation: "Kazzinc LLP, Ust-Kamenogorsk, Kazakhstan"
+  - family-names: Mashkov
+    given-names: Sergey
+    affiliation: "Kazzinc LLP, Ust-Kamenogorsk, Kazakhstan"
+keywords:
+  - industrial control systems
+  - anomaly detection
+  - recommendation evaluation
+  - reference sensitivity
+  - MITRE ATT&CK for ICS
+  - ranking stability
+preferred-citation:
+  type: article
+  title: "Reliability of Technique and Mitigation Recommendations from Industrial Network Anomalies: A Reference-Robust Evaluation on Two Laboratory Datasets"
+  authors:
+    - family-names: Abisheva
+      given-names: Gulsipat
+    - family-names: Atanbayev
+      given-names: Yernat
+    - family-names: Satiyev
+      given-names: Olzhas
+    - family-names: Seniushin
+      given-names: Igor
+    - family-names: Glazyrina
+      given-names: Natalya
+    - family-names: Gaifullin
+      given-names: Maxim
+    - family-names: Mashkov
+      given-names: Sergey
+  journal: "Journal of Cybersecurity and Privacy"
+  year: 2026

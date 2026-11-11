@@ -1,0 +1,46 @@
+{
+  "title": "ICS-DER: code and saved outputs for \"Reliability of Technique and Mitigation Recommendations from Industrial Network Anomalies: A Reference-Robust Evaluation on Two Laboratory Datasets\"",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Code, frozen evidence rules (v1), the four class-to-technique reference mappings, the frozen MITRE ATT&CK for ICS 19.2 knowledge base and saved per-run outputs needed to reproduce every table of the article (anomaly-to-recommendation branch only). Inputs are the public CIC Modbus 2023 and ICS-Flow laboratory datasets, which are not redistributed; no industrial-partner data are included.",
+  "creators": [
+    {
+      "name": "Abisheva, Gulsipat",
+      "affiliation": "TSARKA R&D LLP, Astana, Kazakhstan"
+    },
+    {
+      "name": "Atanbayev, Yernat",
+      "affiliation": "TSARKA R&D LLP, Astana, Kazakhstan"
+    },
+    {
+      "name": "Satiyev, Olzhas",
+      "affiliation": "TSARKA R&D LLP, Astana, Kazakhstan"
+    },
+    {
+      "name": "Seniushin, Igor",
+      "affiliation": "TSARKA R&D LLP, Astana, Kazakhstan"
+    },
+    {
+      "name": "Glazyrina, Natalya",
+      "affiliation": "TSARKA R&D LLP, Astana, Kazakhstan"
+    },
+    {
+      "name": "Gaifullin, Maxim",
+      "affiliation": "Kazzinc LLP, Ust-Kamenogorsk, Kazakhstan"
+    },
+    {
+      "name": "Mashkov, Sergey",
+      "affiliation": "Kazzinc LLP, Ust-Kamenogorsk, Kazakhstan"
+    }
+  ],
+  "keywords": [
+    "industrial control systems",
+    "anomaly detection",
+    "recommendation evaluation",
+    "reference sensitivity",
+    "MITRE ATT&CK for ICS",
+    "ranking stability"
+  ],
+  "access_right": "open"
+}

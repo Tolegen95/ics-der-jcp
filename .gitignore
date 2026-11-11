@@ -1,0 +1,12 @@
+.venv
+__pycache__/
+*.pyc
+.DS_Store
+data/raw/**
+!data/raw/**/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+data/interim/
+tools/
+results/**/*.csv.unpacked
+paper/qa/

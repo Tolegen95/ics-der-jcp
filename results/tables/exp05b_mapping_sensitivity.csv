@@ -1,0 +1,121 @@
+detector,role,target,method,technique_hit_mean,technique_hit_std,precision_at_5_mean,precision_at_5_std,mapping
+AE,dev,CIC (unknown to model),AE + error attribution + rules,0.41219446211188576,0.007294155600668985,0.7000880652821198,0.005962839381878911,original
+AE,dev,CIC (unknown to model),cross-dataset classifier,0.14065934065934066,0.0,0.6740697452836182,0.0,original
+AE,dev,CIC (unknown to model),generic top-5,0.0,0.0,0.5714285714285714,0.0,original
+AE,dev,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.41219446211188576,0.007294155600668985,0.5737430392343686,0.0017367913775738584,original
+AE,dev,CIC (unknown to model),random,0.0,0.0,0.09661649754961067,0.004587536674886786,original
+AE,held-out,CIC (unknown to model),AE + error attribution + rules,0.4064327485380117,0.0012661190113807943,0.5269265756985055,0.010256747641911656,original
+AE,held-out,CIC (unknown to model),cross-dataset classifier,0.0,0.0,0.3979786422578185,0.0,original
+AE,held-out,CIC (unknown to model),generic top-5,0.0,0.0,0.4000000000000001,0.0,original
+AE,held-out,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.4064327485380117,0.0012661190113807943,0.4374398960363873,0.005249715102308055,original
+AE,held-out,CIC (unknown to model),random,0.0,0.0,0.06639362762792626,0.0018047224213814145,original
+AE,held-out,ICS-Flow (unknown to model),AE + error attribution + rules,0.1477856558454767,0.0722875109555338,0.33692366604821417,0.08044013629908023,original
+AE,held-out,ICS-Flow (unknown to model),cross-dataset classifier,0.01879781944648624,0.0033490454034794566,0.3040702848287935,0.006017552652365435,original
+AE,held-out,ICS-Flow (unknown to model),generic top-5,0.0,0.0,0.27999999999999997,3.925231146709438e-17,original
+AE,held-out,ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),0.1477856558454767,0.0722875109555338,0.28738976253741916,0.01903041757043638,original
+AE,held-out,ICS-Flow (unknown to model),random,0.0,0.0,0.06781208990109373,0.0017440680134557032,original
+IF,dev,CIC (unknown to model),cross-dataset classifier,0.1411527248261942,0.0015190575664387547,0.6735502023318222,0.0014015819285117933,original
+IF,dev,CIC (unknown to model),evidence(SHAP+rules),0.3235105289536385,0.012996988766143941,0.5396478836055629,0.09989892987785193,original
+IF,dev,CIC (unknown to model),generic top-5,0.0,0.0,0.5714285714285714,0.0,original
+IF,dev,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.3235105289536385,0.012996988766143941,0.5061957661482458,0.05578817897289538,original
+IF,dev,CIC (unknown to model),random,0.0,0.0,0.09592895330082586,0.031200275999738535,original
+IF,held-out,CIC (unknown to model),cross-dataset classifier,0.0,0.0,0.45018437986859045,9.225438874133246e-05,original
+IF,held-out,CIC (unknown to model),evidence(SHAP+rules),0.38011673327462797,0.00976209970705344,0.5574500666079613,0.033354613299259546,original
+IF,held-out,CIC (unknown to model),generic top-5,0.0,0.0,0.48000000000000015,0.0,original
+IF,held-out,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.38011673327462797,0.00976209970705344,0.6302922621869991,0.005072545750171291,original
+IF,held-out,CIC (unknown to model),random,0.0,0.0,0.09516817945765314,0.05145456944522598,original
+IF,held-out,ICS-Flow (unknown to model),cross-dataset classifier,0.03344255782204252,0.008048032366931893,0.30279575566111283,0.006893013652000585,original
+IF,held-out,ICS-Flow (unknown to model),evidence(SHAP+rules),0.21233774340412603,0.013064721350918442,0.29646602287105517,0.010844425998591789,original
+IF,held-out,ICS-Flow (unknown to model),generic top-5,0.0,0.0,0.27999999999999997,0.0,original
+IF,held-out,ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),0.21233774340412603,0.013064721350918442,0.28893677689383207,0.002980118725774291,original
+IF,held-out,ICS-Flow (unknown to model),random,0.0,0.0,0.06848779263588141,0.004060701534955663,original
+AE,dev,CIC (unknown to model),AE + error attribution + rules,0.003686260829117972,0.0033650435123007572,0.3687239142482743,0.006388019609953771,alternative
+AE,dev,CIC (unknown to model),cross-dataset classifier,0.15409176565245927,0.0,0.43193376950602386,0.0,alternative
+AE,dev,CIC (unknown to model),generic top-5,0.0,0.0,0.3428571428571429,0.0,alternative
+AE,dev,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.003686260829117972,0.0033650435123007572,0.34119036360159405,0.0012808474830540116,alternative
+AE,dev,CIC (unknown to model),random,0.0,0.0,0.06349803924970164,0.00616962497585737,alternative
+AE,held-out,CIC (unknown to model),AE + error attribution + rules,0.0029239766081871343,0.0033498360343244445,0.2409319280624663,0.014644481647772467,alternative
+AE,held-out,CIC (unknown to model),cross-dataset classifier,0.0,0.0,0.26666666666666666,0.0,alternative
+AE,held-out,CIC (unknown to model),generic top-5,0.0,0.0,0.26666666666666666,0.0,alternative
+AE,held-out,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.0029239766081871343,0.0033498360343244445,0.2529221043821103,0.0076182200076223925,alternative
+AE,held-out,CIC (unknown to model),random,0.0,0.0,0.04454063841352015,0.0012106977837769968,alternative
+AE,held-out,ICS-Flow (unknown to model),AE + error attribution + rules,0.12104872414529178,0.06725998801338955,0.3200065450812197,0.06675475527620468,alternative
+AE,held-out,ICS-Flow (unknown to model),cross-dataset classifier,0.0001723543605653223,0.00011941060376207358,0.22264704086969775,0.006602558895838901,alternative
+AE,held-out,ICS-Flow (unknown to model),generic top-5,0.0,0.0,0.20000000000000004,1.962615573354719e-17,alternative
+AE,held-out,ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),0.12104872414529178,0.06725998801338955,0.24497576014769584,0.012822298373321763,alternative
+AE,held-out,ICS-Flow (unknown to model),random,0.0,0.0,0.04398359277322558,0.0018536931698211725,alternative
+IF,dev,CIC (unknown to model),cross-dataset classifier,0.15491457401906103,0.001562929936003914,0.43105472290882824,0.00136452843335527,alternative
+IF,dev,CIC (unknown to model),evidence(SHAP+rules),0.26533034084926765,0.032246643395027086,0.5305601938436407,0.02919433505201411,alternative
+IF,dev,CIC (unknown to model),generic top-5,0.0,0.0,0.3428571428571429,0.0,alternative
+IF,dev,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.26533034084926765,0.032246643395027086,0.37028474639026826,0.0038330937677424977,alternative
+IF,dev,CIC (unknown to model),random,0.0,0.0,0.05254745690982362,0.0038926123896437215,alternative
+IF,held-out,CIC (unknown to model),cross-dataset classifier,0.0,0.0,0.16,0.0,alternative
+IF,held-out,CIC (unknown to model),evidence(SHAP+rules),0.42341416604574494,0.036926697042766715,0.42341416604574494,0.036926697042766715,alternative
+IF,held-out,CIC (unknown to model),generic top-5,0.0,0.0,0.16,0.0,alternative
+IF,held-out,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.42341416604574494,0.036926697042766715,0.244682833209149,0.007385339408553327,alternative
+IF,held-out,CIC (unknown to model),random,0.0,0.0,0.03270363972995552,0.022227877121020208,alternative
+IF,held-out,ICS-Flow (unknown to model),cross-dataset classifier,0.0003361363495366845,0.0003367017537505297,0.2209380694841502,0.008370308920192273,alternative
+IF,held-out,ICS-Flow (unknown to model),evidence(SHAP+rules),0.15502715122125313,0.011235813067357997,0.3243080173601618,0.012851263183230672,alternative
+IF,held-out,ICS-Flow (unknown to model),generic top-5,0.0,0.0,0.20000000000000004,0.0,alternative
+IF,held-out,ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),0.15502715122125313,0.011235813067357997,0.2671696917048323,0.0032394989420932423,alternative
+IF,held-out,ICS-Flow (unknown to model),random,0.0,0.0,0.04406706561910642,0.0031273708335694105,alternative
+AE,dev,CIC (unknown to model),AE + error attribution + rules,0.4129503200106008,0.008530794214115277,0.8036923849310306,0.0021296309436868908,lenient
+AE,dev,CIC (unknown to model),cross-dataset classifier,0.15409176565245927,0.0,0.8033623409345952,0.0,lenient
+AE,dev,CIC (unknown to model),generic top-5,0.0,0.0,0.7142857142857143,0.0,lenient
+AE,dev,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.4129503200106008,0.008530794214115277,0.7124677634504225,0.0010230175675252937,lenient
+AE,dev,CIC (unknown to model),random,0.0,0.0,0.12212335990509748,0.008561462769581465,lenient
+AE,held-out,CIC (unknown to model),AE + error attribution + rules,0.40935672514619886,0.0025322380227615006,0.6473646766004779,0.015690074389062825,lenient
+AE,held-out,CIC (unknown to model),cross-dataset classifier,0.0,0.0,0.5313119755911518,0.0,lenient
+AE,held-out,CIC (unknown to model),generic top-5,0.0,0.0,0.5333333333333333,0.0,lenient
+AE,held-out,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.40935672514619886,0.0025322380227615006,0.563448420171584,0.008294753661141296,lenient
+AE,held-out,CIC (unknown to model),random,0.0,0.0,0.08898257322439392,0.004203335378096341,lenient
+AE,held-out,ICS-Flow (unknown to model),AE + error attribution + rules,0.15326216351369162,0.07201725259727469,0.37283073757005397,0.07590966180005443,lenient
+AE,held-out,ICS-Flow (unknown to model),cross-dataset classifier,0.01879781944648624,0.0033490454034794566,0.3060713676569624,0.0030209050224922797,lenient
+AE,held-out,ICS-Flow (unknown to model),generic top-5,0.0,0.0,0.27999999999999997,3.925231146709438e-17,lenient
+AE,held-out,ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),0.15326216351369162,0.07201725259727469,0.28738976253741916,0.01903041757043638,lenient
+AE,held-out,ICS-Flow (unknown to model),random,0.0,0.0,0.06999809312501866,0.0017051704998713648,lenient
+IF,dev,CIC (unknown to model),cross-dataset classifier,0.15491457401906103,0.001562929936003914,0.8024832943373997,0.0013645284333552875,lenient
+IF,dev,CIC (unknown to model),evidence(SHAP+rules),0.45529796856716515,0.04399048071254648,0.6715788273840134,0.1109553906624784,lenient
+IF,dev,CIC (unknown to model),generic top-5,0.0,0.0,0.7142857142857143,0.0,lenient
+IF,dev,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.45529796856716515,0.04399048071254648,0.6108368512901993,0.048355735732360926,lenient
+IF,dev,CIC (unknown to model),random,0.0,0.0,0.11694221191327427,0.02960156064382028,lenient
+IF,held-out,CIC (unknown to model),cross-dataset classifier,0.0,0.0,0.45018437986859045,9.225438874133246e-05,lenient
+IF,held-out,CIC (unknown to model),evidence(SHAP+rules),0.6090864548759286,0.039741384065835085,0.7864197882092618,0.008798520307973996,lenient
+IF,held-out,CIC (unknown to model),generic top-5,0.0,0.0,0.48000000000000015,0.0,lenient
+IF,held-out,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.6090864548759286,0.039741384065835085,0.6320862065072591,0.004234352116100479,lenient
+IF,held-out,CIC (unknown to model),random,0.0,0.0,0.10185272866851815,0.05383470849704483,lenient
+IF,held-out,ICS-Flow (unknown to model),cross-dataset classifier,0.03344255782204252,0.008048032366931893,0.3046253451126903,0.00410121288242909,lenient
+IF,held-out,ICS-Flow (unknown to model),evidence(SHAP+rules),0.21252606732126353,0.01328521301146757,0.34812752859993285,0.011512228298419441,lenient
+IF,held-out,ICS-Flow (unknown to model),generic top-5,0.0,0.0,0.27999999999999997,0.0,lenient
+IF,held-out,ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),0.21252606732126353,0.01328521301146757,0.28893677689383207,0.002980118725774291,lenient
+IF,held-out,ICS-Flow (unknown to model),random,0.0,0.0,0.07095973301148707,0.004014463546003966,lenient
+AE,dev,CIC (unknown to model),AE + error attribution + rules,0.41219446211188576,0.007294155600668985,0.7000880652821198,0.005962839381878911,direction_aware
+AE,dev,CIC (unknown to model),cross-dataset classifier,0.14065934065934066,0.0,0.6740697452836182,0.0,direction_aware
+AE,dev,CIC (unknown to model),generic top-5,0.0,0.0,0.5714285714285714,0.0,direction_aware
+AE,dev,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.41219446211188576,0.007294155600668985,0.5737430392343686,0.0017367913775738584,direction_aware
+AE,dev,CIC (unknown to model),random,0.0,0.0,0.09661649754961067,0.004587536674886786,direction_aware
+AE,held-out,CIC (unknown to model),AE + error attribution + rules,0.07309941520467837,0.0012661190113807562,0.5269265756985055,0.010256747641911656,direction_aware
+AE,held-out,CIC (unknown to model),cross-dataset classifier,0.0,0.0,0.3979786422578185,0.0,direction_aware
+AE,held-out,CIC (unknown to model),generic top-5,0.0,0.0,0.4000000000000001,0.0,direction_aware
+AE,held-out,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.07309941520467837,0.0012661190113807562,0.4374398960363873,0.005249715102308055,direction_aware
+AE,held-out,CIC (unknown to model),random,0.0,0.0,0.05965875976773871,0.0026741180573774223,direction_aware
+AE,held-out,ICS-Flow (unknown to model),AE + error attribution + rules,0.1477856558454767,0.0722875109555338,0.33692366604821417,0.08044013629908023,direction_aware
+AE,held-out,ICS-Flow (unknown to model),cross-dataset classifier,0.01879781944648624,0.0033490454034794566,0.3040702848287935,0.006017552652365435,direction_aware
+AE,held-out,ICS-Flow (unknown to model),generic top-5,0.0,0.0,0.27999999999999997,3.925231146709438e-17,direction_aware
+AE,held-out,ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),0.1477856558454767,0.0722875109555338,0.28738976253741916,0.01903041757043638,direction_aware
+AE,held-out,ICS-Flow (unknown to model),random,0.0,0.0,0.06781208990109373,0.0017440680134557032,direction_aware
+IF,dev,CIC (unknown to model),cross-dataset classifier,0.1411527248261942,0.0015190575664387547,0.6735502023318222,0.0014015819285117933,direction_aware
+IF,dev,CIC (unknown to model),evidence(SHAP+rules),0.3235105289536385,0.012996988766143941,0.5396478836055629,0.09989892987785193,direction_aware
+IF,dev,CIC (unknown to model),generic top-5,0.0,0.0,0.5714285714285714,0.0,direction_aware
+IF,dev,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.3235105289536385,0.012996988766143941,0.5061957661482458,0.05578817897289538,direction_aware
+IF,dev,CIC (unknown to model),random,0.0,0.0,0.09592895330082586,0.031200275999738535,direction_aware
+IF,held-out,CIC (unknown to model),cross-dataset classifier,0.0,0.0,0.45018437986859045,9.225438874133246e-05,direction_aware
+IF,held-out,CIC (unknown to model),evidence(SHAP+rules),0.40678339994129464,0.025467951828213844,0.5574500666079613,0.033354613299259546,direction_aware
+IF,held-out,CIC (unknown to model),generic top-5,0.0,0.0,0.48000000000000015,0.0,direction_aware
+IF,held-out,CIC (unknown to model),hybrid (3 evidence + 2 generic),0.40678339994129464,0.025467951828213844,0.6302922621869991,0.005072545750171291,direction_aware
+IF,held-out,CIC (unknown to model),random,0.0,0.0,0.08316817945765315,0.047851928764697,direction_aware
+IF,held-out,ICS-Flow (unknown to model),cross-dataset classifier,0.03344255782204252,0.008048032366931893,0.30279575566111283,0.006893013652000585,direction_aware
+IF,held-out,ICS-Flow (unknown to model),evidence(SHAP+rules),0.21233774340412603,0.013064721350918442,0.29646602287105517,0.010844425998591789,direction_aware
+IF,held-out,ICS-Flow (unknown to model),generic top-5,0.0,0.0,0.27999999999999997,0.0,direction_aware
+IF,held-out,ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),0.21233774340412603,0.013064721350918442,0.28893677689383207,0.002980118725774291,direction_aware
+IF,held-out,ICS-Flow (unknown to model),random,0.0,0.0,0.06848779263588141,0.004060701534955663,direction_aware

@@ -1,0 +1,106 @@
+# Dataset class -> MITRE ATT&CK for ICS (v19.2) technique mapping.
+# The only hand-curated part of the knowledge base. Every entry states its evidence:
+# the dataset authors' description of the attack and the ATT&CK technique description.
+# primary: technique the flow-level evidence directly shows.
+# related: techniques the attack enables or causes (impact), used for context only.
+
+icsflow:
+  source: "Dehlaghi-Ghadim et al., IEEE Access 2023, Sec. III (attack scenarios)"
+  classes:
+    ip-scan:
+      primary: [T0846]          # Remote System Discovery
+      related: []
+      evidence: >
+        Dataset: Ettercap ARP-based host discovery of the ICS subnet.
+        ATT&CK T0846: "get a listing of other systems by IP address ... on a network".
+    port-scan:
+      primary: [T0846]          # Remote System Discovery
+      related: [T0888]          # Remote System Information Discovery
+      evidence: >
+        Dataset: Nmap port scan of discovered hosts to find open services (e.g. Modbus/TCP 502).
+        ICS matrix has no separate service-scanning technique; T0846 covers discovery of reachable
+        systems, T0888 covers learning device role/configuration from exposed services.
+    ddos:
+      primary: [T0814]          # Denial of Service
+      related: [T0815, T0813]   # Denial of View, Denial of Control
+      evidence: >
+        Dataset: flood of requests from several agents towards the PLCs/HMI.
+        ATT&CK T0814: "overwhelming the target device with a high volume of requests".
+    mitm:
+      primary: [T0830]          # Adversary-in-the-Middle
+      related: [T0831, T0832]   # Manipulation of Control / of View
+      evidence: >
+        Dataset: ARP-poisoning MitM with false data injection between HMI and PLC.
+        ATT&CK T0830 names ARP poisoning explicitly; injected values manipulate control/view.
+    replay:
+      primary: [T1692.001]      # Unauthorized Message: Command Message (was T0855)
+      related: [T1692.002]      # Unauthorized Message: Reporting Message (was T0856)
+      evidence: >
+        Dataset: previously captured Modbus packets are replayed to disrupt normal control.
+        ATT&CK T1692.001: unauthorized command messages instructing control system assets.
+
+cicmodbus2023:
+  source: >
+    CIC Modbus 2023 (Boakye-Boateng, Ghorbani, Habibi Lashkari, PST 2023): attack names from the dataset page
+    and README, attack-tool log messages, and Modbus fields of the labelled flows (src/icsder/flowgen.py mb_*).
+    The dataset page states the attacks are based on MITRE ATT&CK for ICS techniques but gives no IDs;
+    `confidence` marks how directly the evidence supports the mapping.
+  classes:
+    recon:
+      primary: [T0861]          # Point & Tag Identification
+      related: [T0846, T0888]
+      confidence: high
+      evidence: >
+        Log: "Recon. Range: 125 / 2000 / 65535" - read requests over register/coil ranges (125 is the
+        Modbus maximum registers per read). Collecting point values matches T0861.
+    query_flooding:
+      primary: [T0814]          # Denial of Service
+      related: [T0815]
+      confidence: high
+      evidence: "High volume of Modbus queries; T0814: overwhelming the device with a high volume of requests."
+    length_manipulation:
+      primary: [T0814]
+      related: []
+      confidence: medium
+      evidence: >
+        Requests with a manipulated MBAP length field; T0814 includes "sending the target device a request
+        it does not know how to handle".
+    payload_injection:
+      primary: [T1692.001]      # Unauthorized Message: Command Message
+      related: [T0814]
+      confidence: medium
+      evidence: "Crafted payloads in Modbus requests sent to IEDs (dataset: 'loading payloads')."
+    frame_stacking:
+      primary: [T1692.001]
+      related: [T0814]
+      confidence: medium
+      evidence: "Several Modbus ADUs stacked in one TCP segment to inject extra commands."
+    brute_force_write:
+      primary: [T0806]          # Brute Force I/O
+      related: [T0831]
+      confidence: high
+      evidence: >
+        Log: "Brute force or specific coil. Address: N" - repeated coil writes over addresses;
+        T0806: "repetitively or successively change I/O point values".
+    replay:
+      primary: [T1692.001]
+      related: [T0831]
+      confidence: high
+      evidence: "Captured requests replayed to the IEDs (same behaviour as ICS-Flow replay)."
+    baseline_replay:
+      primary: [T1692.002]      # Unauthorized Message: Reporting Message
+      related: [T0832]
+      confidence: high
+      evidence: "Compromised IED replays baseline (old) responses to the SCADA HMI - spoofed reporting."
+    false_data_injection:
+      primary: [T1692.002]
+      related: [T0832]
+      confidence: high
+      evidence: "Compromised IED returns false values to the HMI; T1692.002 spoof reporting messages."
+    delay_response:
+      primary: [T0815]          # Denial of View
+      related: [T0814]
+      confidence: medium
+      evidence: >
+        Log: "Delaying response by 5-9 s" then "Sending response to client" - reporting withheld;
+        T0815: preventing operators from receiving status and reporting messages.

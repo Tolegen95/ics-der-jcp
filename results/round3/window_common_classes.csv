@@ -1,0 +1,19 @@
+window,method,metric,mean,std,classes,class_set
+0.5 s,AE + error attribution + rules,technique_hit,0.4064327485380117,0.0012661190113807943,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+0.5 s,AE + error attribution + rules,precision_at_5,0.5269265756985057,0.010256747641911678,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+0.5 s,AE + error attribution + rules,p_fixed,0.4976868096166342,0.009772987316609189,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+0.5 s,cross-dataset classifier,technique_hit,0.0,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+0.5 s,cross-dataset classifier,precision_at_5,0.3979786422578185,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+0.5 s,cross-dataset classifier,p_fixed,0.3979786422578185,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+0.5 s,generic top-5,technique_hit,0.0,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+0.5 s,generic top-5,precision_at_5,0.4000000000000001,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+0.5 s,generic top-5,p_fixed,0.4000000000000001,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+1.0 s,AE + error attribution + rules,technique_hit,0.37519393722401234,0.05822591048097054,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+1.0 s,AE + error attribution + rules,precision_at_5,0.49766307302648155,0.049931115440821884,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+1.0 s,AE + error attribution + rules,p_fixed,0.47411611038177454,0.016594476813108064,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+1.0 s,cross-dataset classifier,technique_hit,0.0,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+1.0 s,cross-dataset classifier,precision_at_5,0.3979786422578185,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+1.0 s,cross-dataset classifier,p_fixed,0.3979786422578185,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+1.0 s,generic top-5,technique_hit,0.0,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+1.0 s,generic top-5,precision_at_5,0.4000000000000001,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding
+1.0 s,generic top-5,p_fixed,0.4000000000000001,0.0,6,delay_response|false_data_injection|frame_stacking|length_manipulation|payload_injection|query_flooding

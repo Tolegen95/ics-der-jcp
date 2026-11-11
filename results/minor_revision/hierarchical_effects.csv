@@ -1,0 +1,97 @@
+target,generator,comparator,metric,design,difference,low,high,runs,classes
+CIC (unknown to model),AE + error attribution + rules,generic top-5,p_variable,seed-averaged episode,0.1269265756985055,0.11386939571150095,0.1387404158544509,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,p_variable,seeds x episodes fixed classes,0.12692657569850552,0.1143817413905133,0.138782894736842,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,p_variable,seeds x classes x episodes,0.12692657569850552,-0.005185185185185191,0.27953216374269,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,p_fixed,seed-averaged episode,0.09768680961663416,0.0861604938271605,0.10756010396361272,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,p_fixed,seeds x episodes fixed classes,0.09768680961663416,0.08594541910331381,0.10865821962313188,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,p_fixed,seeds x classes x episodes,0.09768680961663416,-0.004026315789473676,0.1992383040935671,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,ndcg5,seed-averaged episode,0.10289081882936074,0.08894719661659584,0.11517428999008802,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,ndcg5,seeds x episodes fixed classes,0.10289081882936074,0.08928878878860792,0.11580966452608947,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,ndcg5,seeds x classes x episodes,0.10289081882936074,-0.01501620853682372,0.24774470590117975,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,technique,seed-averaged episode,0.4064327485380117,0.39692982456140347,0.4144736842105263,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,technique,seeds x episodes fixed classes,0.4064327485380117,0.401297514619883,0.4115497076023391,3,6
+CIC (unknown to model),AE + error attribution + rules,generic top-5,technique,seeds x classes x episodes,0.4064327485380117,0.07236842105263158,0.8084795321637428,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_variable,seed-averaged episode,0.08948667966211825,0.08337881741390511,0.09492007797270952,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_variable,seeds x episodes fixed classes,0.08948667966211825,0.08337881741390511,0.09519168291098114,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_variable,seeds x classes x episodes,0.08948667966211825,0.011604938271604916,0.16374269005847944,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_fixed,seed-averaged episode,0.060246913580246884,0.05481481481481479,0.0641975308641975,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_fixed,seeds x episodes fixed classes,0.0602469135802469,0.05481481481481479,0.06518518518518517,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_fixed,seeds x classes x episodes,0.0602469135802469,-0.01285185185185185,0.1333333333333333,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),ndcg5,seed-averaged episode,0.03928495848483538,0.03586182975205701,0.042365774344335916,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),ndcg5,seeds x episodes fixed classes,0.039284958484835375,0.03551951687877917,0.042708087217613745,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),ndcg5,seeds x classes x episodes,0.039284958484835375,-0.008224066780500038,0.08747005167489455,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),technique,seed-averaged episode,0.0,0.0,0.0,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),technique,seeds x episodes fixed classes,0.0,0.0,0.0,3,6
+CIC (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),technique,seeds x classes x episodes,0.0,0.0,0.0,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,p_variable,seed-averaged episode,-0.002021357742181541,-0.008695652173913045,0.001754385964912281,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,p_variable,seeds x episodes fixed classes,-0.002021357742181541,-0.005739893211289092,0.0008771929824561404,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,p_variable,seeds x classes x episodes,-0.002021357742181541,-0.011594202898550725,0.0026315789473684214,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,p_fixed,seed-averaged episode,-0.002021357742181541,-0.008695652173913045,0.001754385964912281,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,p_fixed,seeds x episodes fixed classes,-0.002021357742181541,-0.005739893211289092,0.0008771929824561404,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,p_fixed,seeds x classes x episodes,-0.002021357742181541,-0.011594202898550725,0.002631578947368422,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,ndcg5,seed-averaged episode,-0.002351571757991304,-0.009443423070518025,0.001592471864362742,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,ndcg5,seeds x episodes fixed classes,-0.002351571757991304,-0.006150530712130852,0.000796235932181371,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,ndcg5,seeds x classes x episodes,-0.002351571757991304,-0.0125912307606907,0.0026541197739379033,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,technique,seed-averaged episode,0.0,0.0,0.0,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,technique,seeds x episodes fixed classes,0.0,0.0,0.0,3,6
+CIC (unknown to model),cross-dataset classifier,generic top-5,technique,seeds x classes x episodes,0.0,0.0,0.0,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_variable,seed-averaged episode,-0.039461253778568815,-0.04916939994914825,-0.030587962962962963,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_variable,seeds x episodes fixed classes,-0.0394612537785688,-0.046863434754357725,-0.03186273907393283,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_variable,seeds x classes x episodes,-0.0394612537785688,-0.13146601406898895,0.017874396135265546,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_fixed,seed-averaged episode,-0.039461253778568815,-0.04897909780489874,-0.03063084442184366,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_fixed,seeds x episodes fixed classes,-0.0394612537785688,-0.04679398677854056,-0.03200173390400317,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_fixed,seeds x classes x episodes,-0.0394612537785688,-0.13158232336073686,0.01786366076221148,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),ndcg5,seed-averaged episode,-0.06595743210251667,-0.07866909935936907,-0.05246603513065278,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),ndcg5,seeds x episodes fixed classes,-0.06595743210251666,-0.07667630511801957,-0.05482443464550949,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),ndcg5,seeds x classes x episodes,-0.06595743210251666,-0.21935715720415316,0.027120374465606677,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),technique,seed-averaged episode,-0.4064327485380117,-0.4144736842105263,-0.39766081871345027,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),technique,seeds x episodes fixed classes,-0.4064327485380117,-0.41154970760233917,-0.4013157894736842,3,6
+CIC (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),technique,seeds x classes x episodes,-0.4064327485380117,-0.8041301169590644,-0.07381213450292425,3,6
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,p_variable,seed-averaged episode,0.0579460278971631,0.03949678851781348,0.07600048531451037,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,p_variable,seeds x episodes fixed classes,0.056923666048214146,0.0015107419394764573,0.1489985815462522,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,p_variable,seeds x classes x episodes,0.056923666048214146,-0.17978482053520914,0.2887439032670503,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,p_fixed,seed-averaged episode,-0.09288234498636745,-0.09738393772940772,-0.08834690561614258,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,p_fixed,seeds x episodes fixed classes,-0.09372959450509107,-0.12039595953324604,-0.07005704144514092,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,p_fixed,seeds x classes x episodes,-0.09372959450509107,-0.262482707489342,0.055466789944441645,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,ndcg5,seed-averaged episode,0.03169156189446012,0.013221704013290436,0.04943221597095391,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,ndcg5,seeds x episodes fixed classes,0.0316643708845111,-0.024304940686865735,0.11950155605769583,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,ndcg5,seeds x classes x episodes,0.0316643708845111,-0.21614668669057638,0.28662262233497443,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,technique,seed-averaged episode,0.14781479186980706,0.12936602906609365,0.165787008422487,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,technique,seeds x episodes fixed classes,0.14778565584547668,0.09846585699665121,0.22690195031790558,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,generic top-5,technique,seeds x classes x episodes,0.14778565584547668,0.013773408831699769,0.3057785296947099,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_variable,seed-averaged episode,0.04984965044191132,0.03552292257267908,0.06407102662424431,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_variable,seeds x episodes fixed classes,0.049533903510795015,0.007633522230266122,0.11797973218957929,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_variable,seeds x classes x episodes,0.049533903510795015,-0.15597066466684503,0.23741594381640174,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_fixed,seed-averaged episode,-0.10097872244161923,-0.10338320716783124,-0.09877723216679439,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_fixed,seeds x episodes fixed classes,-0.10111935704251022,-0.11354512568023736,-0.09112328152058066,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),p_fixed,seeds x classes x episodes,-0.10111935704251022,-0.22632655851142292,0.0,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),ndcg5,seed-averaged episode,-0.07955822556422187,-0.08146663102297468,-0.07778800824374903,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),ndcg5,seeds x episodes fixed classes,-0.07934793047272475,-0.08900881521742228,-0.07159296071844663,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),ndcg5,seeds x classes x episodes,-0.07934793047272475,-0.17711334341417323,0.0,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),technique,seed-averaged episode,0.0,0.0,0.0,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),technique,seeds x episodes fixed classes,0.0,0.0,0.0,3,5
+ICS-Flow (unknown to model),AE + error attribution + rules,hybrid (3 evidence + 2 generic),technique,seeds x classes x episodes,0.0,0.0,0.0,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,p_variable,seed-averaged episode,0.02510171822419303,0.024689240900537184,0.025475547821765712,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,p_variable,seeds x episodes fixed classes,0.024070284828793507,0.01740467954939474,0.02877005684351438,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,p_variable,seeds x classes x episodes,0.024070284828793507,-0.02608272648515278,0.09081824484052035,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,p_fixed,seed-averaged episode,-0.01136857468849113,-0.011814900581808462,-0.010939103207290721,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,p_fixed,seeds x episodes fixed classes,-0.010836205977030952,-0.03256452070263093,0.0011971511835547676,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,p_fixed,seeds x classes x episodes,-0.010836205977030952,-0.0513051148171102,0.009260832958899108,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,ndcg5,seed-averaged episode,-0.008700398793851104,-0.009158937771105859,-0.008262045030860369,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,ndcg5,seeds x episodes fixed classes,-0.008378133593945814,-0.024318426983622424,0.0002277521969802919,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,ndcg5,seeds x classes x episodes,-0.008378133593945814,-0.03893927492348856,0.0052619932722628715,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,technique,seed-averaged episode,0.01569079555750339,0.014980022434146744,0.01633301139638409,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,technique,seeds x episodes fixed classes,0.01879781944648624,0.015398867750413506,0.021762752894809247,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,generic top-5,technique,seeds x classes x episodes,0.01879781944648624,0.0,0.05655733971658585,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_variable,seed-averaged episode,0.01700534076894125,0.013425146139306291,0.02064610622752605,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_variable,seeds x episodes fixed classes,0.016680522291374383,0.0005666331114933977,0.03294829091397136,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_variable,seeds x classes x episodes,0.016680522291374383,-0.057024364323920274,0.10974376150476407,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_fixed,seed-averaged episode,-0.01946495214374291,-0.023083505741687268,-0.01574238575793236,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_fixed,seeds x episodes fixed classes,-0.018225968514450075,-0.0338216101688194,0.008186430909184842,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),p_fixed,seeds x classes x episodes,-0.018225968514450075,-0.061536200625548744,0.029321611054323217,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),ndcg5,seed-averaged episode,-0.1199501862525331,-0.13808046524578474,-0.10163224465107729,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),ndcg5,seeds x episodes fixed classes,-0.11939043495118169,-0.1953510088303335,-0.06555580046353834,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),ndcg5,seeds x classes x episodes,-0.11939043495118169,-0.3019748546798445,0.033481879639499154,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),technique,seed-averaged episode,-0.13212399631230368,-0.15008737094313307,-0.11404017950513813,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),technique,seeds x episodes fixed classes,-0.12898783639899045,-0.20791589482344636,-0.08020004598109229,3,5
+ICS-Flow (unknown to model),cross-dataset classifier,hybrid (3 evidence + 2 generic),technique,seeds x classes x episodes,-0.12898783639899045,-0.30116818026234393,0.02047867533933486,3,5

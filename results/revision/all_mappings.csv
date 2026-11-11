@@ -1,0 +1,25 @@
+dataset,class,original,alternative,lenient,direction_aware_ied,evidence
+cicmodbus2023,recon,T0861,T0846,T0846|T0861,T0861,"Log: ""Recon. Range: 125 / 2000 / 65535"" - read requests over register/coil ranges (125 is the Modbus maximum registers per read). Collecting point values matches T0861.
+"
+cicmodbus2023,query_flooding,T0814,T0814,T0814,T0814,High volume of Modbus queries; T0814: overwhelming the device with a high volume of requests.
+cicmodbus2023,length_manipulation,T0814,T1692.001,T0814|T1692.001,T0814,"Requests with a manipulated MBAP length field; T0814 includes ""sending the target device a request it does not know how to handle"".
+"
+cicmodbus2023,payload_injection,T1692.001,T0814,T0814|T1692.001,T1692.002,Crafted payloads in Modbus requests sent to IEDs (dataset: 'loading payloads').
+cicmodbus2023,frame_stacking,T1692.001,T0814,T0814|T1692.001,T1692.002,Several Modbus ADUs stacked in one TCP segment to inject extra commands.
+cicmodbus2023,brute_force_write,T0806,T1692.001,T0806|T1692.001,T0806,"Log: ""Brute force or specific coil. Address: N"" - repeated coil writes over addresses; T0806: ""repetitively or successively change I/O point values"".
+"
+cicmodbus2023,replay,T1692.001,T1692.001,T1692.001,T1692.001,Captured requests replayed to the IEDs (same behaviour as ICS-Flow replay).
+cicmodbus2023,baseline_replay,T1692.002,T1692.002,T1692.002,T1692.002,Compromised IED replays baseline (old) responses to the SCADA HMI - spoofed reporting.
+cicmodbus2023,false_data_injection,T1692.002,T1692.002,T1692.002,T1692.002,Compromised IED returns false values to the HMI; T1692.002 spoof reporting messages.
+cicmodbus2023,delay_response,T0815,T0814,T0814|T0815,T0815,"Log: ""Delaying response by 5-9 s"" then ""Sending response to client"" - reporting withheld; T0815: preventing operators from receiving status and reporting messages.
+"
+icsflow,ip-scan,T0846,T0846,T0846,T0846,"Dataset: Ettercap ARP-based host discovery of the ICS subnet. ATT&CK T0846: ""get a listing of other systems by IP address ... on a network"".
+"
+icsflow,port-scan,T0846,T0888,T0846|T0888,T0846,"Dataset: Nmap port scan of discovered hosts to find open services (e.g. Modbus/TCP 502). ICS matrix has no separate service-scanning technique; T0846 covers discovery of reachable systems, T0888 covers learning device role/configuration from exposed services.
+"
+icsflow,ddos,T0814,T0814,T0814,T0814,"Dataset: flood of requests from several agents towards the PLCs/HMI. ATT&CK T0814: ""overwhelming the target device with a high volume of requests"".
+"
+icsflow,mitm,T0830,T0831,T0830|T0831,T0830,"Dataset: ARP-poisoning MitM with false data injection between HMI and PLC. ATT&CK T0830 names ARP poisoning explicitly; injected values manipulate control/view.
+"
+icsflow,replay,T1692.001,T1692.002,T1692.001|T1692.002,T1692.001,"Dataset: previously captured Modbus packets are replayed to disrupt normal control. ATT&CK T1692.001: unauthorized command messages instructing control system assets.
+"

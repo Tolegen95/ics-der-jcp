@@ -1,0 +1,49 @@
+# Operator action templates per ATT&CK for ICS mitigation (authored for ICS-DER).
+# Which mitigations apply comes from MITRE (kb/attack_ics.json); these templates only
+# turn a mitigation into a concrete step and fill in evidence from the alert:
+#   {src} source host, {dst} destination host, {n_dst} distinct destinations in 5 s,
+#   {proto} protocol, {top} top SHAP features.
+# Each template paraphrases the official mitigation description.
+
+M0814:  # Static Network Configuration
+  action: "Pin static ARP entries for {dst} on its peers and alert on any IP-MAC change; investigate {src}."
+M0930:  # Network Segmentation
+  action: "Confirm {src} belongs to the control zone; if not, block it at the zone/conduit boundary."
+M0807:  # Network Allowlists
+  action: "Check whether {src} is authorised to reach {dst}; maintain an allowlist of approved HMI/engineering hosts."
+M0937:  # Filter Network Traffic
+  action: "Filter {proto} traffic from {src} to {dst} at the OT firewall; restrict to required function codes."
+M0931:  # Network Intrusion Prevention
+  action: "Enable an IPS rule for the observed pattern ({top}) on the segment of {dst}."
+M0802:  # Communication Authenticity
+  action: "Enforce authenticated, integrity-protected sessions (e.g. Modbus/TCP Security, TLS) between HMI and {dst}."
+M0813:  # Software Process and Device Authentication
+  action: "Verify authentication of {src} before {dst} accepts commands; reject peers confirmed to be unauthenticated."
+M0810:  # Out-of-Band Communications Channel
+  action: "Keep an out-of-band channel to {dst} so operators retain view/control while the in-band link is disturbed."
+M0811:  # Redundancy of Service
+  action: "Fail over to the redundant controller/communication path for {dst} if it stops responding."
+M0815:  # Watchdog Timers
+  action: "Verify watchdog timers on {dst} are enabled so the device recovers to a safe state under request floods."
+M0953:  # Data Backup
+  action: "Check that current configuration and program backups of {dst} exist before recovery actions."
+M0942:  # Disable or Remove Feature or Program
+  action: "Disable unused services and protocols on {dst} that the observed traffic relies on."
+M0947:  # Audit
+  action: "Audit recent changes on {dst} (program, parameters, ARP/routing) for the time window of the alert."
+M0800:  # Authorization Enforcement
+  action: "Review whether {src} is authorised to issue commands to {dst}; restrict write/command rights to authorised roles."
+M0804:  # Human User Authentication
+  action: "Require operator authentication for command and parameter changes on {dst}."
+M0818:  # Validate Program Inputs
+  action: "Validate command values sent to {dst} against engineering limits before execution."
+M0801:  # Access Management
+  action: "Review which accounts and hosts can access {dst}; remove access not needed for operation."
+M0808:  # Encrypt Network Traffic
+  action: "Encrypt control traffic to {dst} where the devices support it to limit sniffing."
+M0926:  # Privileged Account Management
+  action: "Review privileged accounts able to capture traffic or reconfigure the network near {dst}."
+M0932:  # Multi-factor Authentication
+  action: "Require multi-factor authentication for remote and engineering access to the zone of {dst}."
+DEFAULT:
+  action: "Apply {mid} ({mname}) to {dst}; see the MITRE mitigation description."

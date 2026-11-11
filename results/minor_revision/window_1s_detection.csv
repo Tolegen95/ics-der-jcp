@@ -1,0 +1,4 @@
+target,seed,point,attacks,attack_alerts,false_alerts,normal,explain_recommend_ms_per_alert
+CIC (unknown to model),0,cic_ied,362,310,3520,56098,0.3220603483984427
+CIC (unknown to model),1,cic_ied,362,309,3237,56098,0.31210787701314996
+CIC (unknown to model),2,cic_ied,362,309,3504,56098,0.32849838185044233

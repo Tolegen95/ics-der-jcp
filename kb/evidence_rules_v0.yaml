@@ -1,0 +1,33 @@
+# Evidence -> ATT&CK for ICS technique rules for alerts WITHOUT a known class
+# (anomaly-detector alerts, unknown attacks). A rule fires when one of its features is among
+# the alert's top SHAP features AND deviates from the local baseline in the given direction
+# (high = above the baseline 95th percentile, low = below the 5th). The technique score is the
+# |SHAP| mass of the matching features. Each rule paraphrases the official technique description.
+
+T0806:  # Brute Force I/O
+  rationale: '"repetitively or successively change I/O point values" -> many write requests'
+  features: {mb_writes: high}
+T1692.001:  # Unauthorized Message: Command Message
+  rationale: '"unauthorized command messages ... outside of their intended functionality" -> writes, stacked or malformed request frames'
+  features: {mb_writes: high, mb_stacked_pkts: high, mb_malformed: high, mb_readwrites: high}
+T0814:  # Denial of Service
+  rationale: '"high volume of requests in a short time" or "a request it does not know how to handle"'
+  features: {mb_requests: high, mb_responses: high, sPackets: high, rPackets: high, sLoad: high,
+             rLoad: high, sBytesSum: high, rBytesSum: high, mb_malformed: high}
+T0815:  # Denial of View
+  rationale: '"temporary communication failure ... preventing them from receiving status and reporting messages" -> delayed / missing responses'
+  features: {rInterPacketAvg: high, sInterPacketAvg: high, rAckDelayMax: high, sAckDelayMax: high,
+             rAckDelayAvg: high, sAckDelayAvg: high, rPackets: low}
+T0861:  # Point & Tag Identification
+  rationale: '"collect point and tag values" -> reads over address ranges, exception responses'
+  features: {mb_reads: high, mb_exceptions: high}
+T0846:  # Remote System Discovery
+  rationale: '"get a listing of other systems ... on a network" -> ARP, fan-out, connection probes'
+  features: {proto_ARP: high, ctx_src_uniq_dst_5s: high, ctx_src_uniq_dst_30s: high,
+             ctx_src_arp_5s: high, ctx_src_arp_30s: high, sSynRate: high, rRstRate: high}
+T0830:  # Adversary-in-the-Middle
+  rationale: '"ARP poisoning" and relayed traffic -> ARP with TTL/ACK-delay changes'
+  features: {proto_ARP: high, sttl: low, rttl: low, sAckDelayAvg: high, rAckDelayAvg: high}
+T1692.002:  # Unauthorized Message: Reporting Message
+  rationale: '"spoof reporting messages" -> response payload anomalies at normal volume'
+  features: {rPayloadAvg: high, rPayloadMax: high, rPayloadMin: low}

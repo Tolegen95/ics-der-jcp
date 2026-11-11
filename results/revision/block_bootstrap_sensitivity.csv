@@ -1,0 +1,9 @@
+target,comparator,metric,difference,ci_low,ci_high,class_block_clusters
+CIC (unknown to model),generic top-5,p_fixed,0.09768680961663417,0.08671539961013643,0.10745289148797918,271
+CIC (unknown to model),generic top-5,ndcg5,0.10289081882936073,0.08924097898058522,0.11517428999008802,271
+CIC (unknown to model),hybrid (3 evidence + 2 generic),p_fixed,0.060246913580246884,0.05530864197530861,0.06469135802469134,271
+CIC (unknown to model),hybrid (3 evidence + 2 generic),ndcg5,0.03928495848483538,0.03586182975205701,0.04202346147105808,271
+ICS-Flow (unknown to model),generic top-5,p_fixed,-0.09288234498636744,-0.09738074054329245,-0.08878809239989278,34
+ICS-Flow (unknown to model),generic top-5,ndcg5,0.03169156189446011,0.011272142918727263,0.047310985892895445,34
+ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),p_fixed,-0.10097872244161923,-0.10320011200564606,-0.09850675445950545,34
+ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),ndcg5,-0.07955822556422187,-0.0813698549507662,-0.0775850925493309,34

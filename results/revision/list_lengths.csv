@@ -1,0 +1,28 @@
+target,method,list_n,n_alert_evaluations
+CIC (unknown to model),AE + error attribution + rules,1,59
+CIC (unknown to model),AE + error attribution + rules,3,134
+CIC (unknown to model),AE + error attribution + rules,5,734
+CIC (unknown to model),constant source/development technique,4,927
+CIC (unknown to model),cross-dataset classifier,1,3
+CIC (unknown to model),cross-dataset classifier,5,924
+CIC (unknown to model),generic top-5,5,927
+CIC (unknown to model),hybrid (3 evidence + 2 generic),5,927
+CIC (unknown to model),oracle technique,1,324
+CIC (unknown to model),oracle technique,3,228
+CIC (unknown to model),oracle technique,5,375
+CIC (unknown to model),random,5,927
+CIC (unknown to model),target-majority technique (label-informed),1,927
+ICS-Flow (unknown to model),AE + error attribution + rules,1,10548
+ICS-Flow (unknown to model),AE + error attribution + rules,3,6721
+ICS-Flow (unknown to model),AE + error attribution + rules,5,7536
+ICS-Flow (unknown to model),constant source/development technique,4,24805
+ICS-Flow (unknown to model),cross-dataset classifier,1,5
+ICS-Flow (unknown to model),cross-dataset classifier,3,247
+ICS-Flow (unknown to model),cross-dataset classifier,4,16447
+ICS-Flow (unknown to model),cross-dataset classifier,5,8106
+ICS-Flow (unknown to model),generic top-5,5,24805
+ICS-Flow (unknown to model),hybrid (3 evidence + 2 generic),5,24805
+ICS-Flow (unknown to model),oracle technique,1,12207
+ICS-Flow (unknown to model),oracle technique,5,12598
+ICS-Flow (unknown to model),random,5,24805
+ICS-Flow (unknown to model),target-majority technique (label-informed),5,24805

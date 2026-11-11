@@ -1,0 +1,19 @@
+{
+  "seed_macro_difference": 0.024070284828793507,
+  "seed_averaged_flow_difference": 0.02510171822419303,
+  "saved_conditional_interval": [
+    0.0246892409005371,
+    0.0254755478217657
+  ],
+  "saved_width": 0.0007863069212285974,
+  "independent_check": {
+    "seed": 4011,
+    "replicates": 5000,
+    "interval": [
+      0.024676546978144098,
+      0.025471177496018158
+    ]
+  },
+  "explanation": "Three-decimal formatting collapses distinct limits; conditional interval targets seed-averaged flows, whereas table delta targets mean seed macros. Alert sets differ between seeds.",
+  "status": "PASS"
+}

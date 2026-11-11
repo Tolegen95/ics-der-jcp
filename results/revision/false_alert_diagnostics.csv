@@ -1,0 +1,7 @@
+target,seed,normal_flows,false_alerts,specific_false_alerts,specific_fraction,recorded_test_span_hours,false_alerts_per_span_hour,max_false_alerts_in_hour_bin,note
+CIC (unknown to model),0,59177,3357,367,0.10932380101280906,118.53487212664551,28.320779697752577,56,CIC normal flows sampled; span includes recording gaps; not monitoring uptime or deduplicated incident alerts
+CIC (unknown to model),1,59177,3682,1068,0.29005975013579577,118.53487212664551,31.062588873138214,63,CIC normal flows sampled; span includes recording gaps; not monitoring uptime or deduplicated incident alerts
+CIC (unknown to model),2,59177,3408,869,0.2549882629107981,118.53487212664551,28.751032829890015,71,CIC normal flows sampled; span includes recording gaps; not monitoring uptime or deduplicated incident alerts
+ICS-Flow (unknown to model),0,25233,3175,1703,0.5363779527559055,1.6618260599507226,1910.5489295878215,1745,CIC normal flows sampled; span includes recording gaps; not monitoring uptime or deduplicated incident alerts
+ICS-Flow (unknown to model),1,25233,2962,1664,0.5617825793382849,1.6618260599507226,1782.376670689489,1719,CIC normal flows sampled; span includes recording gaps; not monitoring uptime or deduplicated incident alerts
+ICS-Flow (unknown to model),2,25233,2980,1803,0.6050335570469799,1.6618260599507226,1793.2081291879394,1738,CIC normal flows sampled; span includes recording gaps; not monitoring uptime or deduplicated incident alerts

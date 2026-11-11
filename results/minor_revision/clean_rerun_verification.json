@@ -1,0 +1,139 @@
+{
+  "date": "2026-10-10",
+  "scope": "Fresh isolated venv; archived source; core exp05c recommendation experiment rerun with cached provider-derived input files. Not fresh data download, raw conversion rerun, or full historical run_all.sh.",
+  "python": "Python 3.13.0",
+  "pinned_requirements_sha256": "141af1ec6945ac3c483b6409224821a863e9ea65a024a2594627017e766f43a3",
+  "environment_packages": [
+    "cloudpickle==3.1.2",
+    "contourpy==1.4.0",
+    "cycler==0.12.1",
+    "dpkt==1.9.8",
+    "fonttools==4.66.1",
+    "imbalanced-learn==0.14.2",
+    "joblib==1.6.0",
+    "kiwisolver==1.5.1",
+    "lightgbm==4.7.0",
+    "matplotlib==3.11.2",
+    "narwhals==2.27.1",
+    "numpy==2.5.3",
+    "packaging==26.3",
+    "paho-mqtt==2.1.0",
+    "pandas==3.0.6",
+    "pillow==12.3.0",
+    "pyarrow==26.0.0",
+    "pyparsing==3.3.3",
+    "python-dateutil==2.9.0.post0",
+    "PyYAML==6.0.3",
+    "scapy==2.8.0",
+    "scikit-learn==1.9.1",
+    "scipy==1.18.1",
+    "seaborn==0.13.2",
+    "shap==0.53.0",
+    "six==1.17.0",
+    "sklearn-compat==0.1.6",
+    "slicer==0.0.8",
+    "threadpoolctl==3.7.0",
+    "tqdm==4.70.1",
+    "xgboost==3.4.1"
+  ],
+  "dependency_check": "No broken requirements found.",
+  "regression_tests": "..........\n----------------------------------------------------------------------\nRan 10 tests in 0.073s\n\nOK\n",
+  "core_command": "python -m src.icsder.exp05c_autoencoder_explain",
+  "reconciliation_tolerance": {
+    "rtol": 1e-10,
+    "atol": 1e-12
+  },
+  "excluded_columns": [
+    "explain_recommend_ms_per_alert"
+  ],
+  "checks": [
+    {
+      "file": "exp05c_autoencoder_alerts.csv",
+      "rows": 172805,
+      "compared_columns": [
+        "target",
+        "seed",
+        "point",
+        "alert_id",
+        "top_feature_values",
+        "score_contributions",
+        "anomaly_score",
+        "baseline_threshold",
+        "flow_start",
+        "s_host",
+        "r_host",
+        "protocol",
+        "role",
+        "true_class",
+        "method",
+        "technique_hit",
+        "precision_at_5",
+        "recall",
+        "jaccard",
+        "pred_techniques",
+        "recommended"
+      ],
+      "status": "PASS",
+      "original_sha256": "c7cce711a26e3773547069d76de4be1f03b68bce2263ece2fd76403b26aa8df3",
+      "rerun_sha256": "c7cce711a26e3773547069d76de4be1f03b68bce2263ece2fd76403b26aa8df3"
+    },
+    {
+      "file": "exp05c_autoencoder_detection.csv",
+      "rows": 12,
+      "compared_columns": [
+        "target",
+        "seed",
+        "point",
+        "attacks",
+        "attack_alerts",
+        "false_alerts",
+        "normal"
+      ],
+      "status": "PASS",
+      "original_sha256": "d91a7abf9f8af816e7b5aed3d687f52b61bcf3182043eb91ab4e30b1a95164c5",
+      "rerun_sha256": "82ec6c89df122eb4b0c4cc19084211cbdf560db793204aaba8200ceaf064be05"
+    },
+    {
+      "file": "exp05c_autoencoder_summary_macro.csv",
+      "rows": 17,
+      "compared_columns": [
+        "Unnamed: 0",
+        "Unnamed: 1",
+        "Unnamed: 2",
+        "technique_hit",
+        "technique_hit.1",
+        "precision_at_5",
+        "precision_at_5.1",
+        "recall",
+        "recall.1",
+        "jaccard",
+        "jaccard.1"
+      ],
+      "status": "PASS",
+      "original_sha256": "78e4c203300b1063313a11ced7bfcfd2accccdaf6d4ef3edbd8e8a3441b8df12",
+      "rerun_sha256": "78e4c203300b1063313a11ced7bfcfd2accccdaf6d4ef3edbd8e8a3441b8df12"
+    }
+  ],
+  "input_hashes": {
+    "data/raw/icsflow/ICSFlow_Dataset.csv": {
+      "bytes": 21701558,
+      "sha256": "d95cad67e1de14e19f7e462a92a5d18508f9a987d3aee874869530ecb3b062ff"
+    },
+    "data/processed/cic_external_labelled.parquet": {
+      "bytes": 3413963,
+      "sha256": "707a8bb87dc5532bbdaf314b2b9f671ab6e4b2d27d9719babc41e8e036f73230"
+    },
+    "data/processed/cic_ied_labelled.parquet": {
+      "bytes": 59753985,
+      "sha256": "43cf21b4cf2fa9248b49b56fba142f3978a8e4e99a547a5abc05dde4736cc22f"
+    },
+    "data/processed/cic_scada_labelled.parquet": {
+      "bytes": 47330686,
+      "sha256": "0b22d144af6def35ef53f2171949ee523d5ce25580ca0938a230c9dd1997cac7"
+    },
+    "data/raw/kb_sources/ics-attack.json": {
+      "bytes": 4057891,
+      "sha256": "08b83d2cea6b6d6752468ef0e62e2ab2a53c9443ef72c439ecccb07ab9e89da9"
+    }
+  }
+}

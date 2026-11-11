@@ -1,0 +1,3 @@
+target,test_attacks,test_normal,attack_episodes,annotation_episodes,ambiguous_test_attacks,ambiguous_test_all,constant_technique
+CIC (unknown to model),362,59177,324,362.0,0.0,0.0,T0806
+ICS-Flow (unknown to model),9012,25233,60,,,,T0806

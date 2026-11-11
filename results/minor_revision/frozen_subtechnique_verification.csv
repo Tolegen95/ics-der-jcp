@@ -1,0 +1,3 @@
+technique,name,stix_id,url,modified,version,revoked
+T1692.001,Command Message,attack-pattern--4344d1b8-968b-4697-9ab9-f9abe5f52265,https://attack.mitre.org/techniques/T1692/001,2026-05-12T15:12:00.629Z,1.0,False
+T1692.002,Reporting Message,attack-pattern--527106b3-95a2-4ed2-bf89-db7f0e4d0da0,https://attack.mitre.org/techniques/T1692/002,2026-05-12T15:12:00.633Z,1.0,False
